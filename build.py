@@ -31,7 +31,7 @@ OUT  = os.path.join(HERE, "out")
 # exact-string anchors would break on reformatting.
 A_RENDER = r',\s*t\.config\.manual\s*\?\s*\[e\("li"'
 A_BLOCK  = r'p\s*=\s*d\.exports;\s*e\.default\s*=\s*p'
-MARK     = "/*tsmullvad:v8*/"
+MARK     = "/*tsmullvad:v9*/"
 
 
 def read(path):

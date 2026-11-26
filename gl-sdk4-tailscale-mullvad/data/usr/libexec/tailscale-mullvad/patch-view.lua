@@ -17,7 +17,7 @@ local ROOT   = os.getenv("TSMV_ROOT") or ""
 local VIEW   = ROOT .. "/www/views/gl-sdk4-ui-tailscaleview.common.js.gz"
 local BACKUP = VIEW .. ".tsmullvad-orig"
 local SHARE  = ROOT .. "/usr/share/tailscale-mullvad"
-local MARK   = "/*tsmullvad:v8*/"
+local MARK   = "/*tsmullvad:v9*/"
 
 -- Whitespace-tolerant Lua-pattern anchors. The feed now ships a BEAUTIFIED view
 -- bundle, so exact-string anchors would break on reformatting; %s* absorbs any

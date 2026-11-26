@@ -4,7 +4,8 @@ Adds a **Mullvad exit-node picker** to the GL.iNet admin-UI Tailscale panel:
 a country select (flag + name) and a city select in the panel's own row style,
 with a green active indicator (`● 🇦🇺 Brisbane`) on the label, Apply/Disable
 buttons, and an explicit "not available on this router" message when the
-device has no Mullvad access — instead of silently hiding. Switching between
+device has no Mullvad access (or a "log in" / "turn Tailscale on" hint when
+Tailscale itself is not connected or is switched off) — instead of silently hiding. Switching between
 nodes while one is active is applied live (no restart); after a first enable
 the picker polls until the node is confirmed active.
 
